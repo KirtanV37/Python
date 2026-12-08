@@ -1,0 +1,19 @@
+# python hello.py
+
+- While executing this command, our code which written into file converts into byte code after the python vm which also install along with our installation runs the python file and print the output.
+
+- Byte code have extension of .pyc.
+
+- Byte code is low level and platform independent.
+
+- .pyc [compiled python]
+
+- __pycache__ :- Works only for imported files, not for the top level files.
+
+- PVM (Python Virtual Machine):-
+
+    - runtime engine  [just like v8 for node.js]
+    - Known as Python Interpreter.
+    - Iterating through byte-code instrctions one by one and execute them at runtime.
+
+- Byte code is not Machine Code.
